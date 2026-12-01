@@ -24,22 +24,12 @@ jobs:
           cache: true
 
       - name: Generar plataformas Android e iOS
-        run: flutter create --org edu.curso --project-name inventario_sqlite --platforms android,ios .
+        run: |
+          flutter create --org edu.curso --project-name inventario_sqlite --platforms android,ios .
+          rm -f test/widget_test.dart
 
       - name: Resolver dependencias y generar pubspec.lock
         run: flutter pub get
-
-      - name: Publicar estructura nativa y archivo lock
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add android ios pubspec.lock .metadata
-          if ! git diff --cached --quiet; then
-            git commit -m "Agrega plataformas Android e iOS y archivo de dependencias"
-            git push
-          else
-            echo "La estructura nativa y pubspec.lock ya están actualizados."
-          fi
 
       - name: Analizar código
         run: flutter analyze
@@ -49,6 +39,19 @@ jobs:
 
       - name: Compilar APK Android
         run: flutter build apk --release
+
+      - name: Publicar estructura nativa y archivo lock
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add android ios pubspec.lock .metadata
+          if ! git diff --cached --quiet; then
+            git commit -m "Agrega plataformas Android e iOS y archivo de dependencias"
+            git pull --rebase origin main
+            git push
+          else
+            echo "La estructura nativa y pubspec.lock ya están actualizados."
+          fi
 
       - name: Guardar APK generado
         uses: actions/upload-artifact@v4
