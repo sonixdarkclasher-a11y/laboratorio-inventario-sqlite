@@ -15,20 +15,23 @@
 
 - La aplicación se instala y abre.
 - Se muestra el mensaje de lista vacía al inicio.
-- Se registra un producto de prueba.
-- El producto aparece en el listado.
-- Se edita un producto y el estudiante confirma el guardado del cambio.
-- Se elimina un producto.
-- El producto registrado permanece después de cerrar completamente y volver a abrir la aplicación.
+- Se registran y consultan varios productos.
+- Se edita un producto y se confirma el guardado del cambio.
+- Se cancela una eliminación y el producto permanece.
+- Se guarda un producto sin descripción.
+- Los productos permanecen después de cerrar completamente y volver a abrir la aplicación.
+- Se eliminan todos los productos y la lista continúa vacía después de cerrar y volver a abrir.
 
 Consultar los resultados individuales en [matriz_pruebas.md](matriz_pruebas.md).
 
-## Pendiente antes de la entrega final
+## Evidencias
 
-- Ejecutar las pruebas de validación de entradas vacías, precio no numérico/negativo y cantidad decimal/negativa.
-- Comprobar cancelación del diálogo de eliminación y descripción opcional.
-- Completar los casos P04 y P16.
-- Incorporar las capturas auténticas E1–E8 en `docs/evidencias/`.
-- Revisar que todas las evidencias estén visibles en el repositorio.
+- Nueve capturas originales publicadas en [docs/evidencias/](evidencias/).
+- Se conservaron los nombres originales de los archivos.
 
-No se deben inventar capturas ni marcar como ejecutadas pruebas que no se hayan realizado.
+## Revisión técnica pendiente de confirmación
+
+- Revisar el resultado de la ejecución más reciente de GitHub Actions después de la carga de evidencias.
+- Confirmar que el flujo final termine correctamente con análisis, pruebas automatizadas y compilación APK.
+
+No se deben declarar exitosos los chequeos automáticos hasta que la ejecución correspondiente haya finalizado.
