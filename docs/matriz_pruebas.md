@@ -4,7 +4,7 @@
 **Dispositivo:** Teléfono Android  
 **Fecha de ejecución:** 02/12/2026
 
-> Se marcan como aprobadas únicamente las acciones que el estudiante confirmó haber ejecutado en su teléfono. Las pruebas de validación y los escenarios adicionales permanecen pendientes.
+> Los resultados aprobados corresponden a las pruebas que el estudiante confirmó haber ejecutado en su teléfono. Los casos restantes se mantienen pendientes hasta comprobarlos.
 
 | ID | Prueba | Resultado esperado | Resultado obtenido | Estado |
 |---|---|---|---|---|
@@ -15,10 +15,10 @@
 | P05 | Editar un producto de prueba | Guardar y mostrar los datos modificados | El estudiante confirmó que pudo editarlo | Aprobada |
 | P06 | Eliminar un producto de prueba | Eliminarlo del listado | El estudiante confirmó que se eliminó | Aprobada |
 | P07 | Cancelar una eliminación | El producto debe permanecer | Pendiente de comprobar | Pendiente |
-| P08 | Enviar nombre vacío | Mostrar validación de nombre obligatorio | Pendiente de comprobar | Pendiente |
-| P09 | Ingresar texto no numérico en precio | Mostrar validación de precio | Pendiente de comprobar | Pendiente |
-| P10 | Ingresar precio negativo | Rechazar el valor | Pendiente de comprobar | Pendiente |
-| P11 | Ingresar cantidad decimal o negativa | Rechazar el valor | Pendiente de comprobar | Pendiente |
+| P08 | Enviar nombre vacío | Mostrar validación de nombre obligatorio | El estudiante confirmó que la validación impidió guardar el nombre vacío | Aprobada |
+| P09 | Ingresar texto no numérico en precio | Mostrar validación de precio | El estudiante confirmó que el precio incorrecto fue rechazado | Aprobada |
+| P10 | Ingresar precio negativo | Rechazar el valor | El estudiante confirmó que el precio incorrecto fue rechazado | Aprobada |
+| P11 | Ingresar cantidad decimal o negativa | Rechazar el valor | El estudiante confirmó que la cantidad incorrecta fue rechazada | Aprobada |
 | P12 | Guardar producto sin descripción | Permitir descripción opcional | Pendiente de comprobar | Pendiente |
 | P13 | Cerrar completamente la aplicación | La aplicación se cierra | Se cerró para comprobar persistencia | Aprobada |
 | P14 | Volver a abrir la aplicación | Recuperar los productos guardados | El producto seguía apareciendo | Aprobada |
@@ -28,8 +28,8 @@
 ## Resumen actualizado
 
 - Total de casos: 16
-- Aprobadas: 7
+- Aprobadas: 11
 - Fallidas: 0 reportadas
-- Pendientes: 9
+- Pendientes: 5
 
-**Nota:** No se han marcado como aprobadas las validaciones ni los escenarios que todavía no se han probado. Adjuntar las capturas reales correspondientes en `docs/evidencias/`.
+**Nota:** Adjuntar las capturas reales correspondientes en `docs/evidencias/`. No se deben marcar como ejecutadas las pruebas que todavía no se han realizado.
