@@ -72,10 +72,10 @@ La base de datos SQLite se crea y administra desde el código de la aplicación.
 
 - [Matriz de pruebas P01–P16](docs/matriz_pruebas.md)
 - [Estado de la entrega](docs/estado_entrega.md)
-- [Evidencias solicitadas](docs/evidencias/README.md)
+- [Carpeta de evidencias (9 capturas originales)](docs/evidencias/)
 
-Se han comprobado manualmente en un teléfono Android el registro, la consulta, la edición, la eliminación y la persistencia después de cerrar y volver a abrir la aplicación. La matriz distingue esas comprobaciones de los casos todavía pendientes. Las capturas auténticas deben incorporarse en `docs/evidencias/` antes de la entrega final.
+Las pruebas manuales P01–P16 fueron completadas y documentadas según los resultados confirmados durante la ejecución en un teléfono Android. Las capturas originales se encuentran en `docs/evidencias/`.
 
 ## Conclusión
 
-El proyecto permite practicar la integración de Flutter con SQLite, la separación de responsabilidades, las operaciones CRUD y la comprobación del almacenamiento local. La entrega final debe incluir los resultados reales de las pruebas y sus evidencias correspondientes.
+El proyecto permite practicar la integración de Flutter con SQLite, la separación de responsabilidades, las operaciones CRUD y la comprobación del almacenamiento local. La revisión final también contempla confirmar que la última ejecución de integración continua termine correctamente.
